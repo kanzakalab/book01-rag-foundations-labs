@@ -1,0 +1,10 @@
+{
+ "items": [
+  {"id": "m1", "question": "A shop paid its annual plan by card and asks for a refund of BDT 25,000. Who must approve it, and should a person take over the chat?", "workspace": "support", "need_docs": ["refund-policy", "support-escalation"]},
+  {"id": "m2", "question": "A customer asked us to delete their data. Does a person handle it, and what happens to their invoices?", "workspace": "support", "need_docs": ["data-retention", "support-escalation"]},
+  {"id": "m3", "question": "Which ways can a shop pay for an annual plan, and how fast does each refund arrive?", "workspace": "support", "need_docs": ["payment-methods", "refund-policy"]},
+  {"id": "m4", "question": "An invoice has been unpaid for three weeks and the customer wants to correct a mistake on it. What applies?", "workspace": "support", "need_docs": ["late-payment", "invoice-numbering"]},
+  {"id": "m5", "question": "If we correct an invoice with a credit note, does VAT have to show on it?", "workspace": "support", "need_docs": ["invoice-numbering", "vat-circular"]},
+  {"id": "m6", "question": "A shop paid by Rocket and wants a refund. How long until the money arrives?", "workspace": "support", "need_docs": ["payment-methods", "refund-policy"]}
+ ]
+}

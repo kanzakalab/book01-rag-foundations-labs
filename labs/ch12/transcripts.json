@@ -1,0 +1,103 @@
+{
+ "note": "Recorded fixtures: what an agent said (reference, typed by a person who listened) and what a speech recognizer returned (hypothesis).",
+ "items": [
+  {
+   "id": "v1",
+   "lang": "en",
+   "ref": "How long do I have to get a refund on an annual plan?",
+   "hyp": "how long do i have to get a refund on an annual plan",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ]
+  },
+  {
+   "id": "v2",
+   "lang": "en",
+   "ref": "Is the late fee capped at one thousand taka?",
+   "hyp": "is the late fee capped at 1000 taka",
+   "expect_docs": [
+    "late-payment"
+   ]
+  },
+  {
+   "id": "v3",
+   "lang": "en",
+   "ref": "How fast does a bKash refund arrive?",
+   "hyp": "how fast does a because refund arrive",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ]
+  },
+  {
+   "id": "v4",
+   "lang": "en",
+   "ref": "Who must approve a refund above twenty thousand taka?",
+   "hyp": "who must approve a refund above 20,000 taka",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn",
+    "support-escalation"
+   ]
+  },
+  {
+   "id": "v5",
+   "lang": "bn",
+   "ref": "বার্ষিক প্ল্যানের ফেরত কত দিনের মধ্যে চাইতে হয়?",
+   "hyp": "বার্ষিক প্লানের ফেরত কত দিনের মধ্যে চাইতে হয়",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ]
+  },
+  {
+   "id": "v6",
+   "lang": "bn",
+   "ref": "মাসিক প্ল্যানে সাত দিনের মধ্যে ফেরত পাওয়া যায়?",
+   "hyp": "মাসিক প্ল্যানে ৭ দিনের মধ্যে ফেরত পাওয়া যায়",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ]
+  },
+  {
+   "id": "v7",
+   "lang": "bn",
+   "ref": "বিকাশে ফেরত কত দিনে আসে?",
+   "hyp": "বিকাশে ফেরত কত দিন আসে",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ]
+  },
+  {
+   "id": "v8",
+   "lang": "banglish",
+   "ref": "annual plan er refund koto din?",
+   "hyp": "অ্যানুয়াল প্ল্যান এর রিফান্ড কত দিন",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ]
+  },
+  {
+   "id": "v9",
+   "lang": "en",
+   "ref": "When is service paused for an unpaid invoice?",
+   "hyp": "when is service post for an unpaid invoice",
+   "expect_docs": [
+    "late-payment"
+   ]
+  },
+  {
+   "id": "v10",
+   "lang": "en",
+   "ref": "What does code VAT-7B mean?",
+   "hyp": "what does code that 7 be mean",
+   "expect_docs": [
+    "vat-circular"
+   ]
+  }
+ ]
+}

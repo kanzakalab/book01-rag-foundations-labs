@@ -1,0 +1,20 @@
+# Real-tool track for Book 1: a local model server and PostgreSQL with pgvector.
+# Start: docker compose -f labs/real/docker-compose.yml up -d
+# Models: docker compose -f labs/real/docker-compose.yml exec ollama ollama pull qwen2.5:3b
+#         docker compose -f labs/real/docker-compose.yml exec ollama ollama pull bge-m3
+services:
+  ollama:
+    image: ollama/ollama:0.12.6
+    ports: ["11434:11434"]
+    volumes: [ollama:/root/.ollama]
+  postgres:
+    image: pgvector/pgvector:0.8.1-pg16
+    ports: ["55432:5432"]
+    environment:
+      POSTGRES_USER: policydesk
+      POSTGRES_PASSWORD: policydesk
+      POSTGRES_DB: policydesk
+    volumes: [pg:/var/lib/postgresql/data]
+volumes:
+  ollama: {}
+  pg: {}

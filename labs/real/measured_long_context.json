@@ -1,0 +1,414 @@
+{
+ "model": "qwen2.5:3b",
+ "fact_accuracy": 0.564,
+ "fact_accuracy_by_lang": {
+  "en": 0.625,
+  "bn": 0.0,
+  "banglish": 0.4
+ },
+ "refusal_recall": 0.0,
+ "mean_prompt_tokens": 1814,
+ "median_seconds": 1.9,
+ "rows": [
+  {
+   "id": "q01",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1815,
+   "seconds": 38.5,
+   "answer": "[refund-policy#2] An annual plan may be refunded within 30 days of purchase. The refund is prorated by unused full months, minus a processing fee of 3%.\n\nYou have 30 days from the date of purchase to get a refund on an annual plan.",
+   "fact": true
+  },
+  {
+   "id": "q02",
+   "lang": "bn",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1850,
+   "seconds": 4.1,
+   "answer": "[refund-policy#2] [refund-policy#3] [refund-policy#4] [refund-policy#0] [refund-policy#1] [refund-policy-bn#2] [refund-policy-bn#3] [refund-policy-bn#4] [refund-policy#0]",
+   "fact": false
+  },
+  {
+   "id": "q03",
+   "lang": "banglish",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1813,
+   "seconds": 1.9,
+   "answer": "[refund-policy#2] [refund-policy#3] [refund-policy#4] [refund-policy#0] [refund-policy#1]",
+   "fact": false
+  },
+  {
+   "id": "q04",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1811,
+   "seconds": 5.4,
+   "answer": "[refund-policy#2] An annual plan may be refunded within 30 days of purchase. The refund is prorated by unused full months, minus a processing fee of 3%.\n\nTherefore, the answer is yes, there is a processing fee on annual plan refunds. [refund-policy#2]",
+   "fact": true
+  },
+  {
+   "id": "q05",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1811,
+   "seconds": 4.1,
+   "answer": "[refund-policy#3] Shops can pay by bKash, Nagad, Rocket, Visa or Mastercard. Mobile wallet payments are usually confirmed within 15 minutes. [refund-policy#3] Refunds go back to the original payment method. bKash and Nagad refunds arrive within 3 working days.",
+   "fact": true
+  },
+  {
+   "id": "q06",
+   "lang": "banglish",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1809,
+   "seconds": 4.0,
+   "answer": "[refund-policy#3] Refunds go back to the original payment method. bKash and Nagad refunds arrive within 3 working days. Card refunds arrive within 10 working days.\n\nCard refunds take 10 working days. [refund-policy#3]",
+   "fact": true
+  },
+  {
+   "id": "q07",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1817,
+   "seconds": 1.1,
+   "answer": "[refund-policy#4]",
+   "fact": false
+  },
+  {
+   "id": "q08",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1808,
+   "seconds": 1.0,
+   "answer": "[refund-policy#1]",
+   "fact": false
+  },
+  {
+   "id": "q09",
+   "lang": "bn",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1850,
+   "seconds": 1.8,
+   "answer": "[refund-policy#1]",
+   "fact": false
+  },
+  {
+   "id": "q10",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1808,
+   "seconds": 0.9,
+   "answer": "15% [vat-circular#0]",
+   "fact": true
+  },
+  {
+   "id": "q11",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1811,
+   "seconds": 2.4,
+   "answer": "Category code VAT-7B means that the shop is registered as a small business, and its invoices will show the VAT amount along with the shop's business identification number. [vat-circular#1]",
+   "fact": false
+  },
+  {
+   "id": "q12",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1812,
+   "seconds": 4.4,
+   "answer": "[vat-circular#0] From 1 July, Ledgerline shows VAT (mushak) separately on every subscription invoice, at 15% of the subscription fee.\n\n[refund-policy#0] Effective 1 July. This policy replaces Refund Policy version 1.\n\nThe Finance Circular FC-07 takes effect from [vat-circular#0].",
+   "fact": true
+  },
+  {
+   "id": "q13",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1814,
+   "seconds": 2.4,
+   "answer": "Code VAT-0X marks an exempt account, such as a registered charity: its invoices show VAT as zero with the exemption reference. [vat-circular#1]",
+   "fact": true
+  },
+  {
+   "id": "q14",
+   "lang": "banglish",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1808,
+   "seconds": 1.8,
+   "answer": "[vat-circular#0] [vat-circular#0]\n\nMushak is shown separately on every subscription invoice at 15% of the subscription fee.",
+   "fact": true
+  },
+  {
+   "id": "q15",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1810,
+   "seconds": 1.3,
+   "answer": "INV-YYYY-NNNNN [invoice-numbering#0]",
+   "fact": true
+  },
+  {
+   "id": "q16",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": true,
+   "prompt_tokens": 1811,
+   "seconds": 0.8,
+   "answer": "NOT FOUND [refund-policy#1]",
+   "fact": false
+  },
+  {
+   "id": "q17",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1809,
+   "seconds": 3.4,
+   "answer": "To correct a wrong invoice, you need to issue a credit note numbered CN-YYYY-NNNNN that references the original invoice, then issue a new invoice. [invoice-templates#1]",
+   "fact": true
+  },
+  {
+   "id": "q18",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1808,
+   "seconds": 55.5,
+   "answer": "[data-retention#0][data-retention#1] Invoice records are kept for 6 years after the end of the financial year in which they were issued. However, personal data is removed within 30 days upon a customer's request, and only the invoice amounts and numbers are retained. [refund-policy#0] [refund-policy#1] The refund policy does not specify how long invoice records are kept for refunds or cancellations. Therefore, based on the provided information, invoice records are kept for 6 years after issuance but personal data is removed within 30 days of a customer's request. [vat-circular#0] [vat-circular#1] The VAT circular does not specify how long invoices are retained for VAT purposes. Hence, we cannot determine from the provided information how long invoice records are kept specifically for VAT purposes. [refund-policy-bn#2] [refund-policy-bn#3] [refund-policy-bn#4] These refund policies do not mention the retention period of invoice records. Therefore, based on the given data, there is no specific information about the duration of invoice record retention in these policies. [vat-circular#0] [vat-circular#1] The VAT circular does not specify how long invoices are retained for VAT purposes. Hence, we cannot determine from the provided information how long invoice records are kept specifically for VAT purposes. [refund-policy-bn#2] [refund-policy-bn#3] [",
+   "fact": true
+  },
+  {
+   "id": "q19",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1811,
+   "seconds": 1.4,
+   "answer": "30 days [refund-policy#1]",
+   "fact": true
+  },
+  {
+   "id": "q20",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1810,
+   "seconds": 2.5,
+   "answer": "Service is paused on day 21 if the invoice is still unpaid. [refund-policy#0]",
+   "fact": true
+  },
+  {
+   "id": "q21",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1808,
+   "seconds": 3.2,
+   "answer": "The late fee of 2% of the overdue amount is added for each month the invoice stays unpaid, capped at BDT 1,000 per invoice. [refund-policy#0]",
+   "fact": true
+  },
+  {
+   "id": "q22",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1807,
+   "seconds": 3.2,
+   "answer": "BDT 1,000 per invoice. [late-payment#0]",
+   "fact": true
+  },
+  {
+   "id": "q23",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1807,
+   "seconds": 1.9,
+   "answer": "Reminders go out on day 3, day 7, and day 14 after an invoice's due date. [late-payment#0]",
+   "fact": true
+  },
+  {
+   "id": "q24",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1809,
+   "seconds": 2.3,
+   "answer": "Shops can pay with bKash and Nagad [payment-methods#0].",
+   "fact": true
+  },
+  {
+   "id": "q25",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1812,
+   "seconds": 1.0,
+   "answer": "2 working days [refund-policy#0]",
+   "fact": false
+  },
+  {
+   "id": "q26",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1811,
+   "seconds": 0.8,
+   "answer": "[refund-policy#0]",
+   "fact": false
+  },
+  {
+   "id": "q27",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1811,
+   "seconds": 1.0,
+   "answer": "[support-escalation#0]",
+   "fact": false
+  },
+  {
+   "id": "q28",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1815,
+   "seconds": 0.6,
+   "answer": "Banglish",
+   "fact": true
+  },
+  {
+   "id": "q29",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1812,
+   "seconds": 0.8,
+   "answer": "[support-escalation#0]",
+   "fact": false
+  },
+  {
+   "id": "q30",
+   "lang": "banglish",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1813,
+   "seconds": 0.7,
+   "answer": "[refund-policy#0]",
+   "fact": false
+  },
+  {
+   "id": "q33",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1816,
+   "seconds": 0.9,
+   "answer": "[refund-policy#0]",
+   "fact": false
+  },
+  {
+   "id": "q34",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1815,
+   "seconds": 0.8,
+   "answer": "[refund-policy#3]",
+   "fact": false
+  },
+  {
+   "id": "q35",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1808,
+   "seconds": 2.8,
+   "answer": "According to [vat-circular#1], invoices issued by shops with VAT category code VAT-0X, which marks an exempt account such as a registered charity, show VAT as zero along with the exemption reference.",
+   "fact": true
+  },
+  {
+   "id": "q36",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1810,
+   "seconds": 3.6,
+   "answer": "[vat-circular#1] VAT-0X marks an exempt account, such as a registered charity: its invoices show VAT as zero with the exemption reference. [vat-circular#1]",
+   "fact": true
+  },
+  {
+   "id": "q37",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1823,
+   "seconds": 5.4,
+   "answer": "CN-2026-00012 is likely to be a credit note issued by Ledgerline. The format INV-YYYY-NNNNN is used for invoices, where YYYY represents the year of issuance and NNNNN stands for a five-digit sequence that restarts each year. In contrast, CN stands for Credit Note in this context. [invoice-numbering#1]",
+   "fact": true
+  },
+  {
+   "id": "q38",
+   "lang": "banglish",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1815,
+   "seconds": 0.9,
+   "answer": "[refund-policy#3]",
+   "fact": false
+  },
+  {
+   "id": "q39",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1812,
+   "seconds": 1.9,
+   "answer": "A reseller may return unused licences within 14 days of purchase for a full credit to the reseller account.",
+   "fact": true
+  },
+  {
+   "id": "q40",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1812,
+   "seconds": 2.2,
+   "answer": "Code VAT-7B marks a registered small business: its invoices show the VAT amount and the shop's business identification number. [vat-circular#0]",
+   "fact": false
+  },
+  {
+   "id": "q31",
+   "lang": "en",
+   "expects_refusal": false,
+   "refused": false,
+   "prompt_tokens": 1814,
+   "seconds": 0.9,
+   "answer": "[refund-policy#0]",
+   "fact": false
+  },
+  {
+   "id": "q32",
+   "lang": "bn",
+   "expects_refusal": true,
+   "refused": false,
+   "prompt_tokens": 1822,
+   "seconds": 0.9,
+   "answer": "[refund-policy#0]",
+   "fact": false
+  }
+ ]
+}

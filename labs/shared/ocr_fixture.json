@@ -1,0 +1,6 @@
+{
+  "note": "A scanned VAT notice, its ground truth, and what two OCR engines returned. Fictional.",
+  "ground_truth": "ভ্যাট ১৫% প্রযোজ্য। কোড VAT-7B।",
+  "engine_a": "ভ্যাট ১৫% প্রযোজ্য। কোড VAT-7B।",
+  "engine_b": "ভাট ১৫ % প্রযোজা। কোড VAT-78।"
+}

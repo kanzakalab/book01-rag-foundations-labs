@@ -1,0 +1,7 @@
+{
+ "note": "Text as a PDF extractor returns it: repeated header, page footers, hyphenated line breaks, a table laid out with spaces. Fictional.",
+ "pages": [
+  "LEDGERLINE  ·  FINANCE CIRCULAR FC-07\nVAT on Subscriptions\nFrom 1 July, Ledgerline shows VAT (mush-\nak) separately on every subscription in-\nvoice, at 15% of the subscription fee.\nCategory code   Meaning                      Invoice shows\nVAT-7B          Registered small business    VAT amount and BIN\nVAT-0X          Exempt account               VAT as zero\nPage 1 of 2",
+  "LEDGERLINE  ·  FINANCE CIRCULAR FC-07\nQuestions about a shop's category code go to\nthe finance team, not to support.\nPage 2 of 2"
+ ]
+}

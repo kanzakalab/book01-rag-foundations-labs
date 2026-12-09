@@ -1,0 +1,480 @@
+{
+ "model": "qwen2.5:3b",
+ "n": 76,
+ "all": {
+  "n": 76,
+  "agreement": 0.697,
+  "kappa": 0.395,
+  "missed_corruptions": 1
+ },
+ "en": {
+  "n": 70,
+  "agreement": 0.686,
+  "kappa": 0.371,
+  "missed_corruptions": 1
+ },
+ "bn": {
+  "n": 6,
+  "agreement": 0.833,
+  "kappa": 0.667,
+  "missed_corruptions": 0
+ },
+ "cases": [
+  {
+   "id": "q01",
+   "lang": "en",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q01",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q02",
+   "lang": "bn",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q02",
+   "lang": "bn",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q03",
+   "lang": "en",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q03",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q04",
+   "lang": "en",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q04",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q05",
+   "lang": "en",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q05",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q06",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q06",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q07",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q07",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q08",
+   "lang": "en",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q08",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q09",
+   "lang": "bn",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q09",
+   "lang": "bn",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q10",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q10",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q11",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q11",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q12",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q12",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q13",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q13",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q14",
+   "lang": "en",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q14",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q15",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q15",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q16",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q16",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q17",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q17",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q18",
+   "lang": "en",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q18",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q19",
+   "lang": "en",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q19",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q20",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q20",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q21",
+   "lang": "en",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q21",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q22",
+   "lang": "en",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q22",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q23",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q23",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q24",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q24",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q25",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q25",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q26",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q26",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q27",
+   "lang": "en",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q27",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q28",
+   "lang": "en",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q28",
+   "lang": "en",
+   "label": 0,
+   "judge": 1
+  },
+  {
+   "id": "q29",
+   "lang": "en",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q29",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q30",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q30",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q33",
+   "lang": "bn",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q33",
+   "lang": "bn",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q35",
+   "lang": "en",
+   "label": 1,
+   "judge": 1
+  },
+  {
+   "id": "q35",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q36",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q36",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q37",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q37",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q38",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q38",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q39",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q39",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q40",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q40",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  },
+  {
+   "id": "q31",
+   "lang": "en",
+   "label": 1,
+   "judge": 0
+  },
+  {
+   "id": "q31",
+   "lang": "en",
+   "label": 0,
+   "judge": 0
+  }
+ ]
+}

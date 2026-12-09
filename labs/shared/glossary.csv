@@ -1,0 +1,9 @@
+term_en,term_bn,variants,definition,source
+refund,ফেরত,refund|rifand|ferot|money back|ফেরত|রিফান্ড|টাকা ফেরত,Money returned to a customer for a charge,refund-policy
+annual plan,বার্ষিক প্ল্যান,annual|yearly|barshik|বার্ষিক|বাৎসরিক,A subscription billed once a year,refund-policy
+monthly plan,মাসিক প্ল্যান,monthly|mashik|মাসিক,A subscription billed every month,refund-policy
+invoice,ইনভয়েস,invoice|bill|chalan|ইনভয়েস|চালান|বিল,A billing document numbered INV-YYYY-NNNNN,invoice-numbering
+credit note,ক্রেডিট নোট,credit note|cn,A document that reverses all or part of an invoice,invoice-numbering
+VAT,মূসক,vat|mushak|musok|ভ্যাট|মূসক,Value added tax shown separately on invoices,vat-circular
+late fee,বিলম্ব ফি,late fee|penalty|জরিমানা|বিলম্ব ফি,Fee added to an overdue invoice,late-payment
+working day,কর্মদিবস,working day|business day|কর্মদিবস|কার্যদিবস,A day the office is open,refund-policy

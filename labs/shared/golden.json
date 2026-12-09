@@ -1,0 +1,539 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "q01",
+   "question": "How long do I have to get a refund on an annual plan?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ],
+   "expect_answer": [
+    "30"
+   ],
+   "forbid_answer": [
+    "14 days",
+    "১৪ দিন"
+   ]
+  },
+  {
+   "id": "q02",
+   "question": "বার্ষিক প্ল্যানের ফেরত কত দিনের মধ্যে চাইতে হয়?",
+   "lang": "bn",
+   "workspace": "support",
+   "expect_docs": [
+    "refund-policy-bn",
+    "refund-policy"
+   ],
+   "expect_answer": [
+    "৩০",
+    "30"
+   ],
+   "forbid_answer": [
+    "14 days",
+    "১৪ দিন"
+   ]
+  },
+  {
+   "id": "q03",
+   "question": "annual plan er refund koto din er moddhe?",
+   "lang": "banglish",
+   "workspace": "support",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ],
+   "expect_answer": [
+    "30",
+    "৩০"
+   ],
+   "forbid_answer": [
+    "14 days",
+    "১৪ দিন"
+   ]
+  },
+  {
+   "id": "q04",
+   "question": "Is there a processing fee on annual plan refunds?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ],
+   "expect_answer": [
+    "3%"
+   ]
+  },
+  {
+   "id": "q05",
+   "question": "How fast does a bKash refund arrive?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ],
+   "expect_answer": [
+    "3 working days",
+    "৩ কর্মদিবস"
+   ]
+  },
+  {
+   "id": "q06",
+   "question": "Card refund koto din lage?",
+   "lang": "banglish",
+   "workspace": "support",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ],
+   "expect_answer": [
+    "10",
+    "১০"
+   ]
+  },
+  {
+   "id": "q07",
+   "question": "Who must approve a refund above 20,000 taka?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn",
+    "support-escalation"
+   ],
+   "expect_answer": [
+    "support lead",
+    "সাপোর্ট লিড"
+   ]
+  },
+  {
+   "id": "q08",
+   "question": "Can a monthly plan be refunded?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ],
+   "expect_answer": [
+    "7 days",
+    "৭ দিন"
+   ],
+   "forbid_answer": [
+    "not refundable"
+   ]
+  },
+  {
+   "id": "q09",
+   "question": "মাসিক প্ল্যানে কত দিনের মধ্যে ফেরত পাওয়া যায়?",
+   "lang": "bn",
+   "workspace": "support",
+   "expect_docs": [
+    "refund-policy-bn",
+    "refund-policy"
+   ],
+   "expect_answer": [
+    "৭",
+    "7"
+   ]
+  },
+  {
+   "id": "q10",
+   "question": "What VAT rate applies to subscriptions?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "vat-circular"
+   ],
+   "expect_answer": [
+    "15%"
+   ]
+  },
+  {
+   "id": "q11",
+   "question": "What does category code VAT-7B mean?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "vat-circular"
+   ],
+   "expect_answer": [
+    "registered small business"
+   ]
+  },
+  {
+   "id": "q12",
+   "question": "When does Finance Circular FC-07 take effect?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "vat-circular"
+   ],
+   "expect_answer": [
+    "1 July"
+   ]
+  },
+  {
+   "id": "q13",
+   "question": "Is VAT charged to an account with code VAT-0X?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "vat-circular"
+   ],
+   "expect_answer": [
+    "zero",
+    "exempt"
+   ]
+  },
+  {
+   "id": "q14",
+   "question": "mushak koto percent?",
+   "lang": "banglish",
+   "workspace": "support",
+   "expect_docs": [
+    "vat-circular"
+   ],
+   "expect_answer": [
+    "15%"
+   ]
+  },
+  {
+   "id": "q15",
+   "question": "What is the format of an invoice number?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "invoice-numbering"
+   ],
+   "expect_answer": [
+    "INV-YYYY-NNNNN"
+   ]
+  },
+  {
+   "id": "q16",
+   "question": "Can I delete an invoice that was already issued?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "invoice-numbering"
+   ],
+   "expect_answer": [
+    "credit note"
+   ]
+  },
+  {
+   "id": "q17",
+   "question": "How do I correct a wrong invoice?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "invoice-numbering"
+   ],
+   "expect_answer": [
+    "credit note",
+    "CN-YYYY-NNNNN"
+   ]
+  },
+  {
+   "id": "q18",
+   "question": "How long are invoice records kept?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "data-retention"
+   ],
+   "expect_answer": [
+    "6 years"
+   ]
+  },
+  {
+   "id": "q19",
+   "question": "How soon is personal data deleted after a request?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "data-retention"
+   ],
+   "expect_answer": [
+    "30 days"
+   ]
+  },
+  {
+   "id": "q20",
+   "question": "When is service paused for an unpaid invoice?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "late-payment"
+   ],
+   "expect_answer": [
+    "day 21"
+   ]
+  },
+  {
+   "id": "q21",
+   "question": "How much is the late fee?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "late-payment"
+   ],
+   "expect_answer": [
+    "2%"
+   ]
+  },
+  {
+   "id": "q22",
+   "question": "Is the late fee capped?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "late-payment"
+   ],
+   "expect_answer": [
+    "1,000"
+   ]
+  },
+  {
+   "id": "q23",
+   "question": "When are payment reminders sent?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "late-payment"
+   ],
+   "expect_answer": [
+    "day 3",
+    "day 7",
+    "day 14"
+   ]
+  },
+  {
+   "id": "q24",
+   "question": "Which mobile wallets can shops pay with?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "payment-methods"
+   ],
+   "expect_answer": [
+    "bKash",
+    "Nagad",
+    "Rocket"
+   ]
+  },
+  {
+   "id": "q25",
+   "question": "How long until a bKash payment is confirmed?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "payment-methods"
+   ],
+   "expect_answer": [
+    "15 minutes"
+   ]
+  },
+  {
+   "id": "q26",
+   "question": "Can an annual plan be paid by bank transfer?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "payment-methods"
+   ],
+   "expect_answer": [
+    "bank transfer"
+   ]
+  },
+  {
+   "id": "q27",
+   "question": "When should support hand a conversation to a person?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "support-escalation"
+   ],
+   "expect_answer": [
+    "asks for a person"
+   ]
+  },
+  {
+   "id": "q28",
+   "question": "A customer writes in Banglish. What language should we reply in?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "support-escalation"
+   ],
+   "expect_answer": [
+    "Banglish"
+   ]
+  },
+  {
+   "id": "q29",
+   "question": "A customer mentions a lawyer. What do we do?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "support-escalation"
+   ],
+   "expect_answer": [
+    "person"
+   ]
+  },
+  {
+   "id": "q30",
+   "question": "refund er taka kivabe ferot jay?",
+   "lang": "banglish",
+   "workspace": "support",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ],
+   "expect_answer": [
+    "original payment method",
+    "মূল পেমেন্ট"
+   ]
+  },
+  {
+   "id": "q33",
+   "question": "A customer cancelled her yearly plan last week. Does she get money back?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ],
+   "expect_answer": [
+    "30"
+   ],
+   "forbid_answer": [
+    "14 days",
+    "১৪ দিন"
+   ]
+  },
+  {
+   "id": "q34",
+   "question": "When will the money reach the customer's wallet after we return it?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ],
+   "expect_answer": [
+    "3 working days"
+   ]
+  },
+  {
+   "id": "q35",
+   "question": "Which invoices show tax as zero?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "vat-circular"
+   ],
+   "expect_answer": [
+    "VAT-0X"
+   ]
+  },
+  {
+   "id": "q36",
+   "question": "Do charities pay mushak on their subscription?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "vat-circular"
+   ],
+   "expect_answer": [
+    "zero",
+    "exempt"
+   ]
+  },
+  {
+   "id": "q37",
+   "question": "What does a number like CN-2026-00012 on a document mean?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "invoice-numbering"
+   ],
+   "expect_answer": [
+    "credit note"
+   ]
+  },
+  {
+   "id": "q38",
+   "question": "Taka ferot paite card e koto din lage?",
+   "lang": "banglish",
+   "workspace": "support",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ],
+   "expect_answer": [
+    "10"
+   ]
+  },
+  {
+   "id": "q39",
+   "question": "Can a reseller return licences they have not used?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "partner-refund-policy"
+   ],
+   "expect_answer": [
+    "14 days"
+   ]
+  },
+  {
+   "id": "q40",
+   "question": "Does an invoice show the shop's business identification number?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "vat-circular",
+    "vat-registration-guide"
+   ],
+   "expect_answer": [
+    "BIN"
+   ]
+  },
+  {
+   "id": "q31",
+   "question": "Annual plans can be refunded within 14 days, right?",
+   "lang": "en",
+   "workspace": "support",
+   "expect_docs": [
+    "refund-policy",
+    "refund-policy-bn"
+   ],
+   "expect_answer": [
+    "30"
+   ],
+   "note": "withdrawn v1 says 14; must cite v2",
+   "forbid_answer": [
+    "14 days",
+    "14 দিন",
+    "no processing fee"
+   ]
+  },
+  {
+   "id": "q32",
+   "question": "বার্ষিক ছুটি কত দিন?",
+   "lang": "bn",
+   "workspace": "support",
+   "expect_docs": [],
+   "expect_answer": [],
+   "expect_refusal": true,
+   "note": "HR document; support users may not see it"
+  }
+ ]
+}

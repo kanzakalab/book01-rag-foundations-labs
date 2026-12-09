@@ -1,0 +1,243 @@
+{
+ "version": 1,
+ "note": "Proposed by a model from each chunk, reviewed by Tania and Kolin. Every edge names the document it came from.",
+ "entities": {
+  "annual plan": [
+   "annual plan",
+   "annual",
+   "yearly",
+   "barshik",
+   "বার্ষিক"
+  ],
+  "monthly plan": [
+   "monthly plan",
+   "monthly",
+   "mashik",
+   "মাসিক"
+  ],
+  "refund": [
+   "refund",
+   "refunds",
+   "refunded",
+   "rifand",
+   "ferot",
+   "money back",
+   "ফেরত",
+   "রিফান্ড"
+  ],
+  "bKash": [
+   "bkash",
+   "বিকাশ"
+  ],
+  "Nagad": [
+   "nagad",
+   "নগদ"
+  ],
+  "Rocket": [
+   "rocket",
+   "রকেট"
+  ],
+  "card": [
+   "card",
+   "visa",
+   "mastercard"
+  ],
+  "bank transfer": [
+   "bank transfer",
+   "bank"
+  ],
+  "support lead": [
+   "support lead",
+   "approve",
+   "approval"
+  ],
+  "hand-over to a person": [
+   "person",
+   "human",
+   "take over",
+   "escalate",
+   "escalation"
+  ],
+  "data deletion": [
+   "delete their data",
+   "data deleted",
+   "personal data",
+   "data deletion"
+  ],
+  "invoice": [
+   "invoice",
+   "invoices",
+   "bill",
+   "chalan",
+   "ইনভয়েস",
+   "চালান"
+  ],
+  "credit note": [
+   "credit note",
+   "correct",
+   "correction"
+  ],
+  "late fee": [
+   "late fee",
+   "overdue",
+   "unpaid",
+   "penalty"
+  ],
+  "service pause": [
+   "paused",
+   "pause",
+   "suspended"
+  ],
+  "VAT": [
+   "vat",
+   "mushak",
+   "musok",
+   "ভ্যাট",
+   "মূসক"
+  ],
+  "salary account": [
+   "salary account",
+   "salary"
+  ]
+ },
+ "edges": [
+  [
+   "annual plan",
+   "has refund rule",
+   "refund",
+   "refund-policy"
+  ],
+  [
+   "monthly plan",
+   "has refund rule",
+   "refund",
+   "refund-policy"
+  ],
+  [
+   "refund",
+   "paid back via",
+   "bKash",
+   "refund-policy"
+  ],
+  [
+   "refund",
+   "paid back via",
+   "Nagad",
+   "refund-policy"
+  ],
+  [
+   "refund",
+   "paid back via",
+   "card",
+   "refund-policy"
+  ],
+  [
+   "refund",
+   "above BDT 20,000 needs",
+   "support lead",
+   "refund-policy"
+  ],
+  [
+   "refund",
+   "above BDT 20,000 triggers",
+   "hand-over to a person",
+   "support-escalation"
+  ],
+  [
+   "data deletion",
+   "triggers",
+   "hand-over to a person",
+   "support-escalation"
+  ],
+  [
+   "data deletion",
+   "keeps",
+   "invoice",
+   "data-retention"
+  ],
+  [
+   "invoice",
+   "corrected by",
+   "credit note",
+   "invoice-numbering"
+  ],
+  [
+   "invoice",
+   "when overdue adds",
+   "late fee",
+   "late-payment"
+  ],
+  [
+   "invoice",
+   "when overdue causes",
+   "service pause",
+   "late-payment"
+  ],
+  [
+   "invoice",
+   "shows",
+   "VAT",
+   "vat-circular"
+  ],
+  [
+   "annual plan",
+   "payable by",
+   "bKash",
+   "payment-methods"
+  ],
+  [
+   "annual plan",
+   "payable by",
+   "Nagad",
+   "payment-methods"
+  ],
+  [
+   "annual plan",
+   "payable by",
+   "Rocket",
+   "payment-methods"
+  ],
+  [
+   "annual plan",
+   "payable by",
+   "card",
+   "payment-methods"
+  ],
+  [
+   "annual plan",
+   "payable by",
+   "bank transfer",
+   "payment-methods"
+  ],
+  [
+   "monthly plan",
+   "payable by",
+   "bKash",
+   "payment-methods"
+  ],
+  [
+   "monthly plan",
+   "payable by",
+   "Nagad",
+   "payment-methods"
+  ],
+  [
+   "monthly plan",
+   "payable by",
+   "Rocket",
+   "payment-methods"
+  ],
+  [
+   "monthly plan",
+   "payable by",
+   "card",
+   "payment-methods"
+  ],
+  [
+   "refund",
+   "for staff expenses paid to",
+   "salary account",
+   "hr-expense-policy"
+  ]
+ ]
+}

@@ -1,0 +1,2 @@
+# Only the real-tool track needs these; the offline labs use the standard library.
+psycopg[binary]==3.2.10

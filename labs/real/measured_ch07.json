@@ -1,0 +1,70 @@
+{
+ "models": {
+  "chat": "qwen2.5:3b",
+  "embed": "bge-m3"
+ },
+ "offline_baseline": {
+  "recall@1": 0.923,
+  "recall@3": 0.974,
+  "precision@3": 0.453,
+  "mrr": 0.951,
+  "ndcg@3": 0.931,
+  "fact_accuracy": 0.897,
+  "citation_accuracy": 0.949,
+  "faithfulness": 1.0,
+  "false_refusals": 0.026,
+  "refusal_recall": 1.0,
+  "fact_accuracy[en]": 0.906,
+  "fact_accuracy[bn]": 1.0,
+  "fact_accuracy[banglish]": 0.8
+ },
+ "real_embeddings_extractive": {
+  "recall@1": 0.949,
+  "recall@3": 0.974,
+  "precision@3": 0.462,
+  "mrr": 0.964,
+  "ndcg@3": 0.94,
+  "fact_accuracy": 0.897,
+  "citation_accuracy": 0.949,
+  "faithfulness": 1.0,
+  "false_refusals": 0.026,
+  "refusal_recall": 1.0,
+  "fact_accuracy[en]": 0.906,
+  "fact_accuracy[bn]": 1.0,
+  "fact_accuracy[banglish]": 0.8
+ },
+ "real_embeddings_and_model": {
+  "recall@1": 0.949,
+  "recall@3": 0.974,
+  "precision@3": 0.462,
+  "mrr": 0.964,
+  "ndcg@3": 0.94,
+  "fact_accuracy": 0.769,
+  "citation_accuracy": 0.949,
+  "faithfulness": 1.0,
+  "false_refusals": 0.026,
+  "refusal_recall": 1.0,
+  "fact_accuracy[en]": 0.781,
+  "fact_accuracy[bn]": 1.0,
+  "fact_accuracy[banglish]": 0.6
+ },
+ "fact_accuracy_95ci": [
+  0.615,
+  0.897
+ ],
+ "answer_paths": {
+  "extractive": 17,
+  "model": 21
+ },
+ "vs_baseline": {
+  "fixed": [],
+  "broke": [
+   "q03",
+   "q12",
+   "q16",
+   "q17",
+   "q31"
+  ]
+ },
+ "wall_seconds": 948
+}

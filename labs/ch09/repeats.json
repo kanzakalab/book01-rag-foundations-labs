@@ -1,0 +1,17 @@
+{
+ "note": "A question already answered and cached, then a later question. same=true when the cached answer is right for the later one.",
+ "pairs": [
+  {"first": "How long do I have to get a refund on an annual plan?", "later": "How long do I have to get a refund on an annual plan", "same": true},
+  {"first": "How long do I have to get a refund on an annual plan?", "later": "how long do i have to get a refund on my annual plan?", "same": true},
+  {"first": "How long do I have to get a refund on an annual plan?", "later": "How long do I have to get a refund on a monthly plan?", "same": false},
+  {"first": "How much is the late fee?", "later": "How much is the late fee exactly?", "same": true},
+  {"first": "How much is the late fee?", "later": "Is the late fee capped?", "same": false},
+  {"first": "How fast does a bKash refund arrive?", "later": "How fast does a Rocket refund arrive?", "same": false},
+  {"first": "How fast does a bKash refund arrive?", "later": "How fast does a card refund arrive?", "same": false},
+  {"first": "How fast does a bKash refund arrive?", "later": "how fast does the bkash refund arrive", "same": true},
+  {"first": "When are payment reminders sent?", "later": "When are the payment reminders sent?", "same": true},
+  {"first": "When is service paused for an unpaid invoice?", "later": "When are reminders sent for an unpaid invoice?", "same": false},
+  {"first": "What VAT rate applies to subscriptions?", "later": "What VAT rate applies to subscription invoices?", "same": true},
+  {"first": "Who must approve a refund above 20,000 taka?", "later": "Who must approve a refund above 15,000 taka?", "same": false}
+ ]
+}

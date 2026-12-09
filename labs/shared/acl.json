@@ -1,0 +1,7 @@
+{
+ "note": "Who may read each document. A document not listed is readable by its workspace's group.",
+ "documents": {
+  "partner-refund-policy": ["partner-desk"],
+  "wallet-integration-faq": ["support", "engineering"]
+ }
+}

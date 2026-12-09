@@ -1,0 +1,19 @@
+{"note": "Questions answered from Arif's sales database, with hand-checked answers. today = 2026-09-20.",
+ "today": "2026-09-20",
+ "items": [
+  {"q": "What was revenue in July?", "metric": "revenue", "answer": 48000},
+  {"q": "জুলাই মাসের আয় কত?", "metric": "revenue", "answer": 48000},
+  {"q": "august er revenue koto?", "metric": "revenue", "answer": 4500},
+  {"q": "Revenue in September?", "metric": "revenue", "answer": 4500},
+  {"q": "How many invoices are overdue?", "metric": "overdue_count", "answer": 5},
+  {"q": "বকেয়া ইনভয়েস কয়টি?", "metric": "overdue_count", "answer": 5},
+  {"q": "How much VAT did we collect in July?", "metric": "vat_collected", "answer": 5400},
+  {"q": "mushak collected in september koto?", "metric": "vat_collected", "answer": 675},
+  {"q": "How many active customers in August?", "metric": "active_customers", "answer": 5},
+  {"q": "september e koto active shops?", "metric": "active_customers", "answer": 5}
+ ],
+ "unanswerable": [
+  "Which customer pays most often by bKash?",
+  "What was revenue?",
+  "Show me every customer's phone number"
+ ]}
